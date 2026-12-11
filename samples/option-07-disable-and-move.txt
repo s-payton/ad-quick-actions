@@ -1,0 +1,20 @@
+Illustrative transcript with fictional names. Not captured from a live domain.
+
+Select an option: 7
+
+========================================
+  Disable AD User Account & Move OU
+========================================
+Enter username (SamAccountName): jordan.example
+Auto-detected Terminated Employees: OU=Terminated,DC=example,DC=local
+
+[DRY RUN PREVIEW]
+  Target User : Jordan Example (jordan.example)
+  Action 1    : Disable account
+  Action 2    : Move from 'CN=Jordan Example,OU=Staff,DC=example,DC=local' -> 'OU=Terminated,DC=example,DC=local'
+
+Continue and disable/move jordan.example? [Y/n] (Enter to accept):
+Disabled account: jordan.example
+Moved account to: OU=Terminated,DC=example,DC=local
+
+Press Enter to continue:

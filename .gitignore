@@ -1,0 +1,9 @@
+# Real environment settings
+config.psd1
+
+# Device lists, reports and audit logs
+*.csv
+*.xlsx
+devices*.txt
+logs/
+exports/

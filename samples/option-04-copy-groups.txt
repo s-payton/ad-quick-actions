@@ -1,0 +1,19 @@
+Illustrative transcript with fictional names. Not captured from a live domain.
+
+Select an option: 4
+
+========================================
+  Copy Groups from User 1 to User 2
+========================================
+Source Username (copy FROM): avery.example
+Target Username (copy TO): jordan.example
+
+[DRY RUN PREVIEW] Groups to add to jordan.example (3):
+  + Backup Operators   [PRIVILEGED GROUP]
+  + Shared-Drive-Readers
+  + VPN-Users
+
+Continue and add these 3 group(s) to jordan.example? [Y/n] (Enter to accept): n
+Cancelled.
+
+Press Enter to continue:

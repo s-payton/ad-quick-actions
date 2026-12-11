@@ -1,0 +1,60 @@
+Illustrative transcript with fictional names. Not captured from a live domain.
+
+Select an option: 11
+
+========================================
+  Remove Computers from List (NinjaOne > 6m)
+========================================
+Input .csv or .txt path (Enter for 'C:\Example\ADQuickActions\devices.csv'):
+Detected CSV input; reading column 1 ('Name').
+
+========================================
+  COMPUTER LOOKUP RESULTS
+========================================
+Total computers in input file   : 7
+Found in Active Directory       : 5
+Not found in Active Directory   : 1
+Domain controllers (never deleted): 1
+Excluded by department          : 1
+Skipped (logon/created < 60d): 1
+Eligible for deletion           : 3
+
+========================================
+  COMPUTERS NOT FOUND IN AD
+========================================
+NOT FOUND: EX-PC-099
+
+========================================
+  SKIPPED - RECENT AD LOGON OR CREATED (< 60 DAYS)
+========================================
+
+ComputerName Department Enabled LastLogonDate         WhenCreated
+------------ ---------- ------- -------------         -----------
+EX-LT-031    Warehouse     True 11/30/2026 8:12:04 AM 3/4/2024 10:01:37 AM
+
+
+========================================
+  SKIPPED - DOMAIN CONTROLLERS
+========================================
+DC (skipped): EX-DC-01
+
+Filtered results exported to: C:\Example\ADQuickActions\exports\ComputerGroups.csv
+WARNING:
+[DRY RUN PREVIEW] The following 3 AD computer account(s) are eligible for permanent deletion:
+
+ComputerName Department Enabled OperatingSystem   LastLogonDate
+------------ ---------- ------- ---------------   -------------
+EX-PC-021    Warehouse     True Windows 10 Pro    2/11/2026 9:45:10 AM
+EX-PC-022    Warehouse    False Windows 10 Pro    1/23/2026 4:02:55 PM
+EX-LT-007    Reception     True Windows 11 Pro    3/9/2026 11:30:18 AM
+
+
+PERMANENTLY remove these 3 account(s) and their BitLocker recovery records? (type DELETE to confirm): DELETE
+Deleted: EX-PC-021 (including 1 child record(s))
+Deleted: EX-PC-022 (including 0 child record(s))
+Deleted: EX-LT-007 (including 2 child record(s))
+
+Audit log exported to: C:\Example\ADQuickActions\exports\DeletedComputers_20261211_101500.csv
+Process completed.
+
+Press Enter to continue:
